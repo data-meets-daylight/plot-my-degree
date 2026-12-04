@@ -2,10 +2,11 @@
 
 **Year created:** 2026
 
-
 A reusable Python project that transforms university assessment results into a weighted bubble plot, revealing the academic performance behind each final unit mark.
 
 Designed for anyone who wants to celebrate, explore or better understand their academic achievements through data visualisation.
+
+![Final Plot](plot-my-degree-plot.png)
 
 ## Project Overview
 
