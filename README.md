@@ -80,9 +80,10 @@ The notebook can be run using VS Code with the Python and Jupyter extensions ins
 ### Step 1 — Download the project
 
 1. Download this repository by selecting **Code → Download ZIP** at the top of the GitHub repository.  
-2. Extract the folder to a location on your computer.  
-or alternatively, clone the repository using Git:
+2. Extract the folder to a location on your computer.
 
+
+or alternatively, clone the repository using Git (via the terminal):
 `git clone https://github.com/data-meets-daylight/plot-my-degree.git`
 
 ### Step 2 — Populate the Excel template
